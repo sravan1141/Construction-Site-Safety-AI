@@ -3,6 +3,30 @@
 *jpg.rf.93dd6595c9b6f435a03af2e09588744c.jpg*
 *une-employee-aide-des-voyageurs-en-provenance-de-chine*
 
+# Ignore large dataset files
+source_files/css-data/
+source_files/*.jpg
+source_files/*.jpeg
+source_files/*.png
+source_files/*.jfif
+source_files/*.mp4
+source_files/*.avi
+source_files/*.mov
+
+# Ignore model files (can be large)
+runs/
+yolov8n.pt
+yolov8s.pt
+yolov8m.pt
+yolov8l.pt
+yolov8x.pt
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
 # Ignore common Python files
 __pycache__/
 *.py[cod]
