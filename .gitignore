@@ -1,0 +1,61 @@
+# Ignore files with very long names
+*jpg.rf.35ed51188a266a262a24924aa32463a0.jpg*
+*jpg.rf.93dd6595c9b6f435a03af2e09588744c.jpg*
+*une-employee-aide-des-voyageurs-en-provenance-de-chine*
+
+# Ignore common Python files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model files (can be large)
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Data files (can be very large)
+data/
+datasets/
+*.zip
+*.tar.gz
+*.rar
+
+# Logs
+logs/
+*.log
